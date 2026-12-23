@@ -1,0 +1,76 @@
+[
+  {
+    "id": "guns-1987-sweet-child",
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "year": 1987,
+    "genre": "Hard Rock",
+    "preview": "She's got a smile that it seems to me"
+  },
+  {
+    "id": "acdc-1980-back-in-black",
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "year": 1980,
+    "genre": "Hard Rock",
+    "preview": "Back in black I hit the sack"
+  },
+  {
+    "id": "metallica-1991-enter-sandman",
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "year": 1991,
+    "genre": "Heavy Metal",
+    "preview": "Exit light, enter night"
+  },
+  {
+    "id": "nirvana-1991-smells-like-teen-spirit",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "year": 1991,
+    "genre": "Grunge",
+    "preview": "Load up on guns, bring your friends"
+  },
+  {
+    "id": "nirvana-1992-come-as-you-are",
+    "title": "Come As You Are",
+    "artist": "Nirvana",
+    "year": 1992,
+    "genre": "Grunge"
+  },
+  {
+    "id": "rancid-1995-time-bomb",
+    "title": "Time Bomb",
+    "artist": "Rancid",
+    "year": 1995,
+    "genre": "Punk"
+  },
+  {
+    "id": "green-day-1994-basket-case",
+    "title": "Basket Case",
+    "artist": "Green Day",
+    "year": 1994,
+    "genre": "Punk"
+  },
+  {
+    "id": "dead-kennedys-1980-holiday-in-cambodia",
+    "title": "Holiday in Cambodia",
+    "artist": "Dead Kennedys",
+    "year": 1980,
+    "genre": "Punk"
+  },
+  {
+    "id": "rage-1992-killing-in-the-name",
+    "title": "Killing in the Name",
+    "artist": "Rage Against the Machine",
+    "year": 1992,
+    "genre": "Heavy Metal"
+  },
+  {
+    "id": "pantera-1992-cemetery-gates",
+    "title": "Cemetery Gates",
+    "artist": "Pantera",
+    "year": 1994,
+    "genre": "Heavy Metal"
+  }
+]

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rock Lyrics — Preview</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Rock Lyrics — Preview</h1>
+        <p class="sub">
+          Search by title, artist, year, genre or use voice (dictation works on
+          iPad).
+        </p>
+      </header>
+
+      <div class="controls">
+        <input id="search" placeholder="Search songs or paste lyric text" />
+        <button id="mic">🎤</button>
+      </div>
+
+      <div class="layout">
+        <div class="left">
+          <div id="list"></div>
+        </div>
+        <div class="right">
+          <div id="view">Select a song to view</div>
+        </div>
+      </div>
+
+      <footer>
+        <small>Preview: lyrics stored locally in your browser.</small>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

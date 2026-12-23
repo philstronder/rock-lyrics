@@ -1,0 +1,108 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  color-scheme: light dark;
+}
+body {
+  margin: 0;
+  padding: 1rem;
+  background: #121212;
+  color: #eee;
+}
+#app {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+header h1 {
+  margin: 0;
+}
+.sub {
+  color: #bbb;
+  margin-top: 0.25rem;
+}
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+input#search {
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #0e0e0e;
+  color: #fff;
+}
+button#mic {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: none;
+  background: #222;
+  color: #fff;
+}
+.layout {
+  display: flex;
+  gap: 1rem;
+}
+.left {
+  width: 36%;
+  max-height: 60vh;
+  overflow: auto;
+}
+.right {
+  width: 64%;
+}
+.song {
+  padding: 0.6rem;
+  border-radius: 6px;
+  margin-bottom: 0.4rem;
+  background: #0f0f0f;
+  border: 1px solid #222;
+  cursor: pointer;
+}
+.song.selected {
+  background: #1f6feb;
+}
+.song .meta {
+  color: #bbb;
+  font-size: 0.9rem;
+}
+.view {
+  padding: 1rem;
+  border-radius: 6px;
+  background: #0f0f0f;
+  border: 1px solid #222;
+}
+textarea {
+  width: 100%;
+  height: 50vh;
+  padding: 0.6rem;
+  background: #0b0b0b;
+  color: #fff;
+  border: 1px solid #222;
+}
+.actions {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+button.action {
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  border: none;
+  background: #333;
+  color: #fff;
+}
+footer {
+  margin-top: 1rem;
+  color: #888;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+  .left,
+  .right {
+    width: 100%;
+  }
+}
